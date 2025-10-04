@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Theme Toggle -->
+  <div class="theme-toggle">
+    <button id="themeBtn" title="Toggle Theme">
+      <i data-lucide="moon"></i>
+    </button>
+  </div>
+
+  <!-- Stopwatch -->
+  <div class="stopwatch-container">
+    <h1 id="display">00:00:00.000</h1>
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="reset">Reset</button>
+      <button id="lap">Lap</button>
+    </div>
+
+    <!-- Lap List -->
+    <ul id="laps"></ul>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>Copyright © 2025 Jasmine Daniel</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Run after DOM is ready
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
